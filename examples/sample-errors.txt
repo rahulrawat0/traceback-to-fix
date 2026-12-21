@@ -1,0 +1,10 @@
+Try each line with: traceback-to-fix "<line>"
+
+ModuleNotFoundError: No module named 'requests'
+NameError: name 'total' is not defined
+KeyError: 'username'
+TypeError: Cannot read properties of undefined (reading 'name')
+Error: Cannot find module 'express'
+Error: listen EADDRINUSE: address already in use :::3000
+fatal: not a git repository (or any of the parent directories): .git
+CONFLICT (content): Merge conflict in app.py
