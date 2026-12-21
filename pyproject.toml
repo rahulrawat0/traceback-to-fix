@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceback-to-fix"
+version = "1.0.0"
+description = "Paste a Python, JavaScript/Node or Git error and get a plain-English cause plus a step-by-step fix. Offline, no API key."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Rahul Rawat" }]
+keywords = ["error", "traceback", "debugging", "python", "javascript", "git", "cli", "offline"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Debuggers",
+]
+
+[project.scripts]
+traceback-to-fix = "traceback_to_fix.cli:main"
+ttf = "traceback_to_fix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
